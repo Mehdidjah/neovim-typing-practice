@@ -1,0 +1,20 @@
+return {
+  include = {
+    -- Only report on files inside your plugin's lua directory
+    "lua/neovim%-typing%-practice/.*",
+    "lua/neovim%-typing%-practice/.*/.*"
+  },
+  exclude = {
+    -- Ignore the tests themselves and the downloaded dependencies
+    "tests/.*",
+    "%.tests/.*",
+    -- Ignore the presentation layer and orchestrator
+    "lua/neovim%-typing%-practice/init%.*",
+    -- "ui/init%.*",
+    -- "core/init%.*",
+    -- "lua/neovim%-typing%-practice/input/init.lua"
+    "core/definitions%.*",
+    "core/state%.*",
+    "healt%.*"
+  }
+}
